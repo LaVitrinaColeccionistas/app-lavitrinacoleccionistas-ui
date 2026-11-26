@@ -7,6 +7,7 @@ import "./index.css";
 import App from "./App.jsx";
 import { AuthProvider } from "./context/AuthContext";
 import ErrorBoundary from "./components/common/ErrorBoundary";
+import NodoBadge from "./components/common/NodoBadge.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -16,6 +17,7 @@ createRoot(document.getElementById("root")).render(
           <App />
         </ErrorBoundary>
       </AuthProvider>
+      <NodoBadge />
     </BrowserRouter>
   </StrictMode>
 );
